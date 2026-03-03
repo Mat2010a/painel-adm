@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>M7 ADMIN MASTER</title>
+    <style>
+        body{background:#050505;color:#fff;font-family:monospace;text-align:center;padding:50px}.admin-box{border:2px solid #5865f2;padding:25px;background:#111;display:inline-block;width:400px;border-radius:8px;box-shadow:0 0 15px rgba(88,101,242,.2)}input{width:90%;padding:12px;margin:15px 0;background:#000;border:1px solid #333;color:#00ff00;outline:none}button{width:95%;padding:12px;margin:5px;cursor:pointer;font-weight:700;text-transform:uppercase;border:none;border-radius:4px;transition:.2s}button:active{transform:scale(.98)}
+    </style>
+</head>
+<body>
+    <div class="admin-box">
+        <h2 style="color:#5865f2">M7 MASTER CONTROL</h2>
+        <input type="text" id="_0x_k" placeholder="COLE A KEY DO CLIENTE">
+        <br>
+        <button onclick="_0x_m7('hwids','none')" style="background:#f1c40f;color:#000">🔄 RESETAR HWID</button>
+        <button onclick="_0x_m7('bans','true')" style="background:#ff3333;color:#fff">💀 BANIR KEY</button>
+        <button onclick="_0x_m7('bans','false')" style="background:#333;color:#fff">😇 DESBANIR</button>
+    </div>
+
+    <script>
+        /* M7 ADMIN ENCRYPTION 
+           PROTECTED INTERFACE
+        */
+        const _0x51a2 = [
+            '\x68\x74\x74\x70\x73\x3a\x2f\x2f\x6d\x37\x2d\x68\x75\x62\x2d\x36\x63\x36\x34\x65\x2d\x64\x65\x66\x61\x75\x6c\x74\x2d\x72\x74\x64\x62\x2e\x66\x69\x72\x65\x62\x61\x73\x65\x69\x6f\x2e\x63\x6f\x6d\x2f',
+            '\x76\x61\x6c\x75\x65',
+            '\x50\x55\x54',
+            '\x4f\x70\x65\x72\x61\x63\x61\x6f\x20\x53\x75\x43\x45\x53\x53\x4f\x3a\x20',
+            '\x20\x61\x74\x75\x61\x6c\x69\x7a\x61\x64\x61\x21',
+            '\x43\x61\x64\x65\x20\x61\x20\x6b\x65\x79\x3f'
+        ];
+
+        async function _0x_m7(_0x1, _0x2) {
+            const _0x3 = document.getElementById('\x5f\x30\x78\x5f\x6b')[_0x51a2[1]].trim();
+            if (!_0x3) return alert(_0x51a2[5]);
+
+            const _0x4 = _0x51a2[0] + _0x1 + '\x2f' + _0x3 + '\x2e\x6a\x73\x6f\x6e';
+
+            try {
+                await fetch(_0x4, {
+                    method: _0x51a2[2],
+                    body: JSON.stringify(_0x2)
+                });
+                alert(_0x51a2[3] + _0x3 + _0x51a2[4]);
+            } catch (e) {
+                alert('\x45\x72\x72\x6f\x20\x64\x65\x20\x63\x6f\x6e\x65\x78\x61\x6f\x21');
+            }
+        }
+    </script>
+</body>
+</html>
